@@ -1,0 +1,7 @@
+STOCK PORTFOLIO REPORT
+========================================
+
+AAPL | Quantity: 5 | Price: $180 | Total: $900
+
+========================================
+Total Investment = $900
